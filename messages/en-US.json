@@ -265,7 +265,7 @@
         "subtitle": "Advanced Chrome & Firefox DevTools Extension",
         "category": "Frontend & DevTools",
         "year": "2026",
-        "status": "Completed",
+        "status": "In development",
         "company": "Personal Project",
         "architecture": "Manifest V3 Multi-Entry + Correlation Engine + Zustand",
         "description": "Browser DevTools extension for deep frontend inspection: smart console capture, network analysis (4xx/5xx, slow/duplicate routes), localStorage tree inspector, Web Vitals/TTFB severity metrics, and automated error correlation.",

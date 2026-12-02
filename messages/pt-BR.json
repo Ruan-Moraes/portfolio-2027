@@ -265,7 +265,7 @@
         "subtitle": "Extensão Avançada para Chrome & Firefox DevTools",
         "category": "Frontend & DevTools",
         "year": "2026",
-        "status": "Concluído",
+        "status": "Em desenvolvimento",
         "company": "Projeto Autoral",
         "architecture": "Manifest V3 Multi-Entry + Motor de Correlação + Zustand",
         "description": "Extensão de navegador para inspeção profunda de aplicações web: captura inteligente de console, análise de rede (4xx/5xx e rotas lentas/duplicadas), árvore de localStorage, métricas Web Vitals/TTFB e correlação automática de erros.",
