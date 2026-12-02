@@ -230,19 +230,34 @@
           "Datos locales en SQLite con exportación y restauración de copias de seguridad."
         ]
       },
+      "finmind": {
+        "title": "FinMind",
+        "subtitle": "Finanzas personales con copiloto de IA",
+        "category": "Full Stack y Finanzas",
+        "year": "2026",
+        "status": "Publicado",
+        "company": "Proyecto personal",
+        "architecture": "Monolito modular con Vertical Slices",
+        "description": "Aplicación web para gestionar ingresos, gastos, tarjetas, metas y presupuestos. Combina la conciliación de extractos con un copiloto de IA para consultar los datos financieros de la cuenta.",
+        "features": [
+          "Importación de extractos en CSV, OFX, XLSX, PDF y TXT con detección de duplicados.",
+          "Presupuestos por categoría, metas de saldo, proyecciones y comparaciones mensuales.",
+          "Copiloto con recuperación híbrida (RAG), historial de chat y gráficos. El registro en la aplicación requiere invitación."
+        ]
+      },
       "dbmind": {
         "title": "DBMind",
-        "subtitle": "Auditor de Bases de Datos con IA",
-        "category": "Backend & Data",
+        "subtitle": "Asistente de SQL y diagnóstico de bases de datos con IA",
+        "category": "Backend y Datos",
         "year": "2026",
-        "status": "Completado",
-        "company": "Proyecto Propio",
-        "architecture": "Clean Architecture + Spec-Driven Development (SDD) + FSD + TDD",
-        "description": "Plataforma inteligente para auditoría de bases de datos relacionales (PostgreSQL y SQL Server), análisis de planes de ejecución y recomendaciones de optimización asistidas por IA.",
+        "status": "En desarrollo",
+        "company": "Proyecto personal",
+        "architecture": "Clean Architecture + Feature-Sliced Design",
+        "description": "Herramienta para inspeccionar esquemas de PostgreSQL y SQL Server, generar consultas con IA y validar el SQL antes de ejecutarlo.",
         "features": [
-          "Motor en Java y Spring Boot para inspección de metadatos, planes de ejecución y estadísticas en PostgreSQL y SQL Server.",
-          "Procesamiento asíncrono de auditorías mediante RabbitMQ y caché en Redis.",
-          "Interfaz modular construida bajo Feature-Sliced Design (FSD) con reportes accionables de SQL tuning."
+          "API en .NET 10 con Dapper y ADO.NET para consultar metadatos.",
+          "Validación de SQL mediante árboles de sintaxis abstracta (AST) y almacenamiento cifrado de credenciales.",
+          "Interfaz en Angular con explorador de esquemas, consola SQL e historial de diagnósticos."
         ]
       },
       "debugInsight": {

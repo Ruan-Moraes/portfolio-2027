@@ -230,19 +230,34 @@
           "Local SQLite storage with backup export and restore."
         ]
       },
+      "finmind": {
+        "title": "FinMind",
+        "subtitle": "Personal finance with an AI copilot",
+        "category": "Full Stack & Finance",
+        "year": "2026",
+        "status": "Published",
+        "company": "Personal project",
+        "architecture": "Modular monolith with Vertical Slices",
+        "description": "Web app for tracking income, expenses, cards, goals, and budgets. It combines statement reconciliation with an AI copilot that can answer questions about account data.",
+        "features": [
+          "CSV, OFX, XLSX, PDF, and TXT statement imports with duplicate detection.",
+          "Category budgets, balance goals, projections, and month-to-month comparisons.",
+          "Copilot with hybrid retrieval (RAG), chat history, and charts. App registration requires an invitation."
+        ]
+      },
       "dbmind": {
         "title": "DBMind",
-        "subtitle": "AI-Powered Database Auditor",
+        "subtitle": "AI-assisted SQL and database diagnostics",
         "category": "Backend & Data",
         "year": "2026",
-        "status": "Completed",
-        "company": "Personal Project",
-        "architecture": "Clean Architecture + Spec-Driven Development (SDD) + FSD + TDD",
-        "description": "Intelligent auditing platform for relational databases (PostgreSQL and SQL Server), featuring automated execution plan analysis, index bottleneck detection, and AI-assisted SQL optimization recommendations.",
+        "status": "In development",
+        "company": "Personal project",
+        "architecture": "Clean Architecture + Feature-Sliced Design",
+        "description": "Tool for inspecting PostgreSQL and SQL Server schemas, generating queries with AI, and validating SQL before execution.",
         "features": [
-          "Java and Spring Boot engine inspecting metadata, execution plans, and table statistics across PostgreSQL and SQL Server.",
-          "Asynchronous heavy audit processing via RabbitMQ and diagnostic caching with Redis.",
-          "Modular analytical frontend built with Feature-Sliced Design (FSD) delivering actionable SQL tuning reports."
+          ".NET 10 API with Dapper and ADO.NET for reading database metadata.",
+          "SQL validation using abstract syntax trees (ASTs) and encrypted credential storage.",
+          "Angular interface with a schema explorer, SQL console, and diagnostic history."
         ]
       },
       "debugInsight": {

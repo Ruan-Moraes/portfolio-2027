@@ -98,6 +98,18 @@ function FeaturedProjectCardComponent({ project }: FeaturedProjectCardProps) {
             </a>
           )}
 
+          {project.liveUrl && (
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-xl border border-[var(--ui-border)] bg-[var(--ui-surface-elevated)] px-4 py-2 text-xs font-semibold text-[var(--ui-text-primary)] transition-all hover:border-[var(--ui-accent)]/50"
+            >
+              <ExternalLink className="h-3.5 w-3.5 text-[var(--ui-accent)]" />
+              <span>{t('githubSection.liveDemo')}</span>
+            </a>
+          )}
+
           {project.secondaryGithubUrl && (
             <a
               href={project.secondaryGithubUrl}

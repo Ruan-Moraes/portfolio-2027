@@ -9,6 +9,7 @@ export type ProjectCategoryFilter =
 export type FeaturedProjectId =
   | 'mangaReader'
   | 'pingo'
+  | 'finmind'
   | 'dbmind'
   | 'debugInsight'
   | 'capysCrm'
@@ -90,24 +91,32 @@ export const FEATURED_PROJECTS: FeaturedProjectMetadata[] = [
     accentGradient: 'from-teal-500/20 via-cyan-500/10 to-transparent',
   },
   {
+    id: 'finmind',
+    slug: 'finmind',
+    filterTags: ['fullstack', 'frontend', 'backend'],
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Prisma', 'SQLite', 'Turso', 'RAG'],
+    githubUrl: 'https://github.com/Ruan-Moraes/FinMind',
+    liveUrl: 'https://finmind-six.vercel.app/',
+    isPrivate: false,
+    accentGradient: 'from-emerald-500/20 via-green-500/10 to-transparent',
+  },
+  {
     id: 'dbmind',
     slug: 'dbmind-ai-auditor',
     filterTags: ['backend', 'fullstack'],
     technologies: [
-      'Java',
-      'Spring Boot',
+      'C#',
+      '.NET 10',
+      'Dapper',
       'PostgreSQL',
       'SQL Server',
-      'RabbitMQ',
-      'Redis',
-      'React',
+      'Angular',
       'TypeScript',
       'Clean Architecture',
       'Feature-Sliced Design',
-      'Execution Plan Analysis',
       'Docker',
     ],
-    githubUrl: 'https://github.com/Ruan-Moraes',
+    githubUrl: 'https://github.com/Ruan-Moraes/DBmind',
     liveUrl: null,
     isPrivate: false,
     accentGradient: 'from-purple-500/20 via-indigo-500/10 to-transparent',
