@@ -214,6 +214,22 @@
           "Mobile reader with vertical, paginated and dual-page modes, private projects and progress stored in SQLite. Translation gateway under construction; tests with JUnit, Testcontainers, Vitest, Testing Library and MSW."
         ]
       },
+      "pingo": {
+        "title": "Pingo",
+        "subtitle": "Pomodoro, hydration, and workout timers",
+        "category": "Mobile",
+        "year": "2026",
+        "status": "In development",
+        "company": "Personal project",
+        "architecture": "Feature-Sliced Design + SQLite",
+        "description": "An Android and iOS app for focus, hydration, and workouts. Core features work offline and require no account.",
+        "features": [
+          "Pomodoro timer with tasks, configurable breaks, and session history.",
+          "Water intake logging, daily goals, reminders, and widgets.",
+          "Workout timers for intervals, Tabata, EMOM, and AMRAP.",
+          "Local SQLite storage with backup export and restore."
+        ]
+      },
       "dbmind": {
         "title": "DBMind",
         "subtitle": "AI-Powered Database Auditor",

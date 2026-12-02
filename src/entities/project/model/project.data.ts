@@ -8,6 +8,7 @@ export type ProjectCategoryFilter =
 
 export type FeaturedProjectId =
   | 'mangaReader'
+  | 'pingo'
   | 'dbmind'
   | 'debugInsight'
   | 'capysCrm'
@@ -70,6 +71,23 @@ export const FEATURED_PROJECTS: FeaturedProjectMetadata[] = [
     liveUrl: null,
     isPrivate: false,
     accentGradient: 'from-emerald-500/20 via-teal-500/10 to-transparent',
+  },
+  {
+    id: 'pingo',
+    slug: 'pingo',
+    filterTags: ['mobile'],
+    technologies: [
+      'React Native',
+      'Expo',
+      'TypeScript',
+      'SQLite',
+      'Zustand',
+      'Feature-Sliced Design',
+    ],
+    githubUrl: 'https://github.com/Ruan-Moraes/Pingo',
+    liveUrl: null,
+    isPrivate: false,
+    accentGradient: 'from-teal-500/20 via-cyan-500/10 to-transparent',
   },
   {
     id: 'dbmind',

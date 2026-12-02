@@ -214,6 +214,22 @@
           "Leitor mobile com modos vertical, paginado e duplo, projetos privados e progresso persistido em SQLite. Gateway de tradução em construção; testes com JUnit, Testcontainers, Vitest, Testing Library e MSW."
         ]
       },
+      "pingo": {
+        "title": "Pingo",
+        "subtitle": "Pomodoro, hidratação e timer de treino",
+        "category": "Mobile",
+        "year": "2026",
+        "status": "Em desenvolvimento",
+        "company": "Projeto autoral",
+        "architecture": "Feature-Sliced Design + SQLite",
+        "description": "Aplicativo para Android e iOS que reúne foco, hidratação e treino. Os recursos principais funcionam offline e dispensam cadastro.",
+        "features": [
+          "Timer Pomodoro com tarefas, pausas configuráveis e histórico de sessões.",
+          "Registro de consumo de água, metas diárias, lembretes e widgets.",
+          "Temporizadores de treino para intervalos, Tabata, EMOM e AMRAP.",
+          "Dados locais em SQLite com exportação e restauração de backups."
+        ]
+      },
       "dbmind": {
         "title": "DBMind",
         "subtitle": "Auditor de Banco de Dados Assistido por IA",
